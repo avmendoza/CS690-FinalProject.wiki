@@ -20,9 +20,7 @@ UC3: Analyze the data
 * FR2: Show metric such as % completion
 * NFR1: There may be categories such as 'Satisfactory' or 'Excellent' 
 
-UC4: Report the data
-* FR1: Share the report with other friends and other users
-* NFR1: The data can be made into a pdf and shared by email.
+ 
 
  
  
