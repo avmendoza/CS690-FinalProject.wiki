@@ -1,14 +1,14 @@
 Welcome to the CS690-FinalProject wiki!
 
-### # Business Requirement
+### Business Requirement
 We create software that tracks how users such as Alex spends their time to help them increase their productivity.
 
 
-# Use Cases
+### Use Cases
 
 UC 1: Collect user's data 
-* [FR1: User shall input their activity](https://github.com/avmendoza/CS690-FinalProject/issues/8)
-* FR2: User shall input the time of their activity
+* [UC1 FR1: User shall input their activity](https://github.com/avmendoza/CS690-FinalProject/issues/1)
+* [UC1 FR2: User shall input time of their activity](https://github.com/avmendoza/CS690-FinalProject/issues/2)
 * NFR1: User can input their time in 12hr or 24hr format
 
 UC 2: Collect user's to do list
