@@ -7,7 +7,7 @@ We create software that tracks how users such as Alex spends their time to help 
 # Use Cases
 
 UC 1: Collect user's data 
-* FR1: User shall input their activity 
+* [FR1: User shall input their activity](https://github.com/avmendoza/CS690-FinalProject/issues/8)
 * FR2: User shall input the time of their activity
 * NFR1: User can input their time in 12hr or 24hr format
 
