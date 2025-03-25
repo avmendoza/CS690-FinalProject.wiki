@@ -13,13 +13,12 @@ UC 1: Collect user's data
 
 UC 2: Collect user's to do list
 * [UC 2 FR1: User shall input their to do list](https://github.com/avmendoza/CS690-FinalProject/issues/4)
-* NFR1: the to do list will be chosen from a clean interface or select categories
+* [UC2 NFR1: the to do list will be chosen from a clean interface or select categories](https://github.com/avmendoza/CS690-FinalProject/issues/5)
 
 UC3: Analyze the data
-* FR1: Compare the activity against the to do list
-* FR2: Show metric such as % completion
-* NFR1: There may be categories such as 'Satisfactory' or 'Excellent' 
-
+* [UC3 FR1: Compare the activity against the to do list](https://github.com/avmendoza/CS690-FinalProject/issues/6)
+* [UC3 FR2: Show metric such as % completion](https://github.com/avmendoza/CS690-FinalProject/issues/7)
+* [UC3 NFR1: There may be categories such as 'Satisfactory' or 'Excellent'](https://github.com/avmendoza/CS690-FinalProject/issues/8)
  
 
  
