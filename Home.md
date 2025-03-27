@@ -22,7 +22,7 @@ UC3: Analyze the data
  
 ### Constraints
  
- * The only constraint for this project is that you have to use dotnet version 8 and produce a console project as the user interface.
+The only constraint for this project is that you have to use dotnet version 8 and produce a console project as the user interface.
 
 
 
