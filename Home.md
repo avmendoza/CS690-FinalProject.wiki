@@ -20,9 +20,11 @@ UC3: Analyze the data
 * [UC3 FR2: Show metric such as % completion](https://github.com/avmendoza/CS690-FinalProject/issues/7)
 * [UC3 NFR1: There may be categories such as 'Satisfactory' or 'Excellent'](https://github.com/avmendoza/CS690-FinalProject/issues/8)
  
+### Constraints
+ 
+ * The only constraint for this project is that you have to use dotnet version 8 and produce a console project as the user interface.
 
- 
- 
+
 
 
 
