@@ -7,7 +7,7 @@ We create software that tracks how users such as Alex spends their time to help 
 ### Use Cases
 
 UC 1: Collect user's data 
-* 
+* [UC1 FR1: User shall input their activity and time of activity](https://github.com/avmendoza/CS690-FinalProject/issues/1)
 * [UC1 NFR1: User can input their time in 12hr or 24hr format](https://github.com/avmendoza/CS690-FinalProject/issues/3)
 
 UC 2: Collect user's to do list
