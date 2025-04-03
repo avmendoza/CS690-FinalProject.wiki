@@ -1,6 +1,7 @@
 ### UI Design
 
-![image](https://github.com/user-attachments/assets/0f65be50-5ddc-44d5-b1fd-1a7b0a7c4035)
+![image](https://github.com/user-attachments/assets/3f5ec8d9-2d59-4599-b9c7-a43b99560ad0)
+
 
 
 ## Reference Prototype
