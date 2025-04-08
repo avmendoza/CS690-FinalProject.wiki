@@ -6,53 +6,46 @@ You can follow the steps in the deployment document to run it in your local.
 
 ### Usage
 
-You will face a menu to select manager or driver mode.
+1) You will be prompted for your for name.  
+* Enter your name.
 
-image
-Use driver mode when driving a bus and entering data about stops.
+2) You will be asked to choose from 4 items in the menu:
 
-Select your name as the driver:
+* ![image](https://github.com/user-attachments/assets/8234ad57-63ab-4296-90a9-8d812089c712)
 
-image
 
-Select which loop you will be driving:
+3) **Press 1** to Select Menu 1: To Do Log 
 
-image
+* Enter your to do item and press enter
+   Repeat for as many items as needed
+   e.g. 3 times (eat, shower, exercise)
+* Type 'END' to finish
 
-Select a stop:
+4) **Press 2** to Select Menu 2: Event Log 
 
-image
+* Enter your event items and press enter
+   Repeat for as many items as needed
+   e.g 4 times (eat, pray, love, work)
+* Type 'END' to finish
 
-Enter the number of passengers boarded:
+4) **Press 3** to Select Menu 3: To Do Analysis
 
-image
+* This will output your to do Efficiency Percentage.
+  *  "This is how efficient you were today
+   * You completed 1 of 3 items on your To Do List.
+   * You efficiency percentage is 33.33%
 
-Application will ask you to continue entering data or exit
+5) **Press 4** to Exit.
 
-image
+* This will exit the program
 
-continue will make you select the next stop and enter passenger count again.
 
-end will quit the program.
 
-Use manager mode to manage stops, loops, and see reports.
 
-Select one of these tasks as a manager:
-image
-etc.
 
-Pages 5
-Find a page…
-Home
-Deployment Document
-Developer Documentation
-Prototype
-User Documentation
-Run the application
-Usage
-Clone this wiki locally
-https://github.com/hergin/CS690-BusShuttleProject.wiki.git
-Footer
+
+
+ 
 
 
 
