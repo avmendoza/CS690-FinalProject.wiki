@@ -1,6 +1,6 @@
 ### Download the executable
 * Go to the latest release:
-https://github.com/hergin/CS690-BusShuttleProject/releases/
+https://github.com/avmendoza/CS690-FinalProject/releases
 * Download the executable called BusShuttleProject.zip
 * Unzip it in your local
 
@@ -8,4 +8,4 @@ https://github.com/hergin/CS690-BusShuttleProject/releases/
 * Install dotnet runtime [.NET Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
 * Go inside the directory you have unzipped
 * Run the following command in terminal
-dotnet BusShuttle.dll
+dotnet ToDo.dll
