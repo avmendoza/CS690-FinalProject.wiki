@@ -2,6 +2,7 @@
 
 ### Run the application
 You can follow the steps in the deployment document to run it in your local.
+https://github.com/avmendoza/CS690-FinalProject/wiki/Deployment-Document
 
 
 ### Usage
