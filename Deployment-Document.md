@@ -1,7 +1,7 @@
 ### Download the executable
 * Go to the latest release:
 https://github.com/avmendoza/CS690-FinalProject/releases
-* Download the executable called BusShuttleProject.zip
+* Download the executable called ToDoProject.zip
 * Unzip it in your local
 
 ### Running the application
