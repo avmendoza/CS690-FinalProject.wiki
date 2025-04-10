@@ -22,6 +22,9 @@ https://github.com/avmendoza/CS690-FinalProject/wiki/Deployment-Document
    e.g. 3 times (eat, shower, exercise)
 * Type 'END' to finish
 
+![Screenshot (251)](https://github.com/user-attachments/assets/fcf54cdd-26c1-4389-b9cd-84b555bb4f39)
+
+
 4) **Press 2** to Select Menu 2: Event Log 
 
 * Enter your event items and press enter
@@ -29,12 +32,18 @@ https://github.com/avmendoza/CS690-FinalProject/wiki/Deployment-Document
    e.g 4 times (eat, pray, love, work)
 * Type 'END' to finish
 
+![Screenshot (252)](https://github.com/user-attachments/assets/b894164a-eb2a-4007-8dac-ba7a88971886)
+
+
 4) **Press 3** to Select Menu 3: To Do Analysis
 
 * This will output your to do Efficiency Percentage.
   *  "This is how efficient you were today
    * You completed 1 of 3 items on your To Do List.
    * You efficiency percentage is 33.33%
+
+![Screenshot (253)](https://github.com/user-attachments/assets/5661857d-351a-456d-a57b-ead4cb06b7c7)
+
 
 5) **Press 4** to Exit.
 
