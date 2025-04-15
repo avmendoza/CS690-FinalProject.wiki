@@ -19,30 +19,30 @@ https://github.com/avmendoza/CS690-FinalProject/wiki/Deployment-Document
 
 * Enter your to do item and press enter
    Repeat for as many items as needed
-   e.g. 3 times (eat, shower, exercise)
-* Type 'END' to finish
+   e.g. 3 times (Eat, Sleep, Workout)
+* Select 'END' to finish
 
-![Screenshot (251)](https://github.com/user-attachments/assets/fcf54cdd-26c1-4389-b9cd-84b555bb4f39)
+![Screenshot (254)](https://github.com/user-attachments/assets/3f692aeb-5df2-4aff-862c-5abb35acb3ef)
+
 
 
 4) **Press 2** to Select Menu 2: Event Log 
 
 * Enter your event items and press enter
    Repeat for as many items as needed
-   e.g 4 times (eat, pray, love, work)
-* Type 'END' to finish
+   e.g 4 times (eat, sleep, social media, run errands)
+* Select 'END' to finish
 
-![Screenshot (252)](https://github.com/user-attachments/assets/b894164a-eb2a-4007-8dac-ba7a88971886)
+![Screenshot (255)](https://github.com/user-attachments/assets/287a1a6b-f7eb-4923-851a-b1fd6ebc6b64)
+
 
 
 4) **Press 3** to Select Menu 3: To Do Analysis
 
 * This will output your to do Efficiency Percentage.
-  *  "This is how efficient you were today
-   * You completed 1 of 3 items on your To Do List.
-   * You efficiency percentage is 33.33%
 
-![Screenshot (253)](https://github.com/user-attachments/assets/5661857d-351a-456d-a57b-ead4cb06b7c7)
+![Screenshot (256)](https://github.com/user-attachments/assets/17016c63-bff1-466c-b4f2-43abb20f66fb)
+
 
 
 5) **Press 4** to Exit.
