@@ -22,7 +22,8 @@ https://github.com/avmendoza/CS690-FinalProject/wiki/Deployment-Document
    e.g. 3 times (Eat, Sleep, Workout)
 * Select 'END' to finish
 
-![Screenshot (254)](https://github.com/user-attachments/assets/3f692aeb-5df2-4aff-862c-5abb35acb3ef)
+![Screenshot (251)](https://github.com/user-attachments/assets/9f212379-9268-4531-a247-113ff620517e)
+
 
 
 
@@ -33,7 +34,8 @@ https://github.com/avmendoza/CS690-FinalProject/wiki/Deployment-Document
    e.g 4 times (eat, sleep, social media, run errands)
 * Select 'END' to finish
 
-![Screenshot (255)](https://github.com/user-attachments/assets/287a1a6b-f7eb-4923-851a-b1fd6ebc6b64)
+![Screenshot (252)](https://github.com/user-attachments/assets/96f20630-dfcc-4107-a136-502e109f4cd2)
+
 
 
 
