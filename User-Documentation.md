@@ -12,42 +12,43 @@ https://github.com/avmendoza/CS690-FinalProject/wiki/Deployment-Document
 
 2) You will be asked to choose from 4 items in the menu:
 
-* ![image](https://github.com/user-attachments/assets/8234ad57-63ab-4296-90a9-8d812089c712)
+![Screenshot (259)](https://github.com/user-attachments/assets/aa44c251-81c4-48fb-bca7-78d27059ce53)
 
 
-3) **Press 1** to Select Menu 1: To Do Log 
+3) **Select by cursor 1** to Select Menu 1: To Do Log 
 
-* Enter your to do item and press enter
+* Select by cursor your to do item and press enter
    Repeat for as many items as needed
    e.g. 3 times (Eat, Sleep, Workout)
 * Select 'END' to finish
 
-![Screenshot (251)](https://github.com/user-attachments/assets/9f212379-9268-4531-a247-113ff620517e)
+![Screenshot (260)](https://github.com/user-attachments/assets/eaa215d1-e1bb-43e8-aec3-b043e2963444)
 
 
 
 
-4) **Press 2** to Select Menu 2: Event Log 
+
+4) **Select 2** to Select Menu 2: Event Log 
 
 * Enter your event items and press enter
    Repeat for as many items as needed
    e.g 4 times (eat, sleep, social media, run errands)
 * Select 'END' to finish
 
-![Screenshot (252)](https://github.com/user-attachments/assets/96f20630-dfcc-4107-a136-502e109f4cd2)
+![Screenshot (262)](https://github.com/user-attachments/assets/3e3da8ac-950f-444c-b48c-e5c38a75dc93)
+
+
+4) **Select 3** to Select Menu 3: To Do Analysis
+
+* This will output tables of your To Dos, Agenda, and Completed To Dos.
+* This will output your to do Efficiency Percentage and summary.
+
+![Screenshot (263)](https://github.com/user-attachments/assets/86913d66-8b04-4fd9-9455-3de4781906d2)
 
 
 
 
-4) **Press 3** to Select Menu 3: To Do Analysis
-
-* This will output your to do Efficiency Percentage.
-
-![Screenshot (256)](https://github.com/user-attachments/assets/17016c63-bff1-466c-b4f2-43abb20f66fb)
-
-
-
-5) **Press 4** to Exit.
+5) **Select 4** to Exit.
 
 * This will exit the program
 
