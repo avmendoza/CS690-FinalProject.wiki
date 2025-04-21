@@ -15,9 +15,9 @@ https://github.com/avmendoza/CS690-FinalProject/wiki/Deployment-Document
 ![Screenshot (259)](https://github.com/user-attachments/assets/aa44c251-81c4-48fb-bca7-78d27059ce53)
 
 
-3) **Select by cursor 1** to Select Menu 1: To Do Log 
+3) **Choose cursor 1** to Select Menu 1: To Do Log 
 
-* Select by cursor your to do item and press enter
+* Move cursor your to do item and press enter
    Repeat for as many items as needed
    e.g. 3 times (Eat, Sleep, Workout)
 * Select 'END' to finish
@@ -28,7 +28,7 @@ https://github.com/avmendoza/CS690-FinalProject/wiki/Deployment-Document
 
 
 
-4) **Select 2** to Select Menu 2: Event Log 
+4) **Choose 2** to Select Menu 2: Event Log 
 
 * Enter your event items and press enter
    Repeat for as many items as needed
@@ -38,7 +38,7 @@ https://github.com/avmendoza/CS690-FinalProject/wiki/Deployment-Document
 ![Screenshot (262)](https://github.com/user-attachments/assets/3e3da8ac-950f-444c-b48c-e5c38a75dc93)
 
 
-4) **Select 3** to Select Menu 3: To Do Analysis
+4) **Choose 3** to Select Menu 3: To Do Analysis
 
 * This will output tables of your To Dos, Agenda, and Completed To Dos.
 * This will output your to do Efficiency Percentage and summary.
@@ -48,7 +48,7 @@ https://github.com/avmendoza/CS690-FinalProject/wiki/Deployment-Document
 
 
 
-5) **Select 4** to Exit.
+5) **Choose 4** to Exit.
 
 * This will exit the program
 
