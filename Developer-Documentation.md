@@ -9,15 +9,15 @@ This document is about how to replicate the development environment for this pro
 * git clone https://github.com/avmendoza/CS690-FinalProject
 
 ### Testing
-* CD into the solution folder
+* cd into the solution folder
 * cd ToDoProject
 * Run the test command
 * dotnet test If you can see the tests passing, you successfully have the development environment.
 
 ### Running
 * Go inside the project directory
-* cd ToDoProject CD into solution
-* cd ToDo CD into project
+* cd ToDoProject (change directory into the solution)
+* cd ToDo (change directory into the project)
 * dotnet run
 
 ### Development
@@ -30,9 +30,8 @@ The repository is protected so you can not directly commit to the main branch. P
 * Create a pull request
 
 ### Making a release
-* Inside the solution directory
-* dotnet publish
-* Copy/paste stops.txt file to the publish folder noted in the output of the command
+* Go inside the solution directory
+* dotnet publish to publish the release
 * zip -r ToDoProject.zip * to create the zip file of the executables
 * Create a new release in GitHub with the appropriate version number and notes
 
