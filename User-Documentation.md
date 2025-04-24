@@ -19,7 +19,7 @@ https://github.com/avmendoza/CS690-FinalProject/wiki/Deployment-Document
 
 * Move cursor your to do item and press enter
    Repeat for as many items as needed
-   e.g. 3 times (Eat, Sleep, Workout)
+   e.g. 3 times (Eat, Sleep, Study CS)
 * Select 'END' to finish
 
 ![Screenshot (260)](https://github.com/user-attachments/assets/eaa215d1-e1bb-43e8-aec3-b043e2963444)
@@ -32,7 +32,7 @@ https://github.com/avmendoza/CS690-FinalProject/wiki/Deployment-Document
 
 * Enter your event items and press enter
    Repeat for as many items as needed
-   e.g 4 times (eat, sleep, social media, run errands)
+   e.g 4 times (Eat, Sleep, Social media, Walk Dog)
 * Select 'END' to finish
 
 ![Screenshot (262)](https://github.com/user-attachments/assets/3e3da8ac-950f-444c-b48c-e5c38a75dc93)
@@ -43,7 +43,8 @@ https://github.com/avmendoza/CS690-FinalProject/wiki/Deployment-Document
 * This will output tables of your To Dos, Agenda, and Completed To Dos.
 * This will output your to do Efficiency Percentage and summary.
 
-![Screenshot (263)](https://github.com/user-attachments/assets/86913d66-8b04-4fd9-9455-3de4781906d2)
+![Screenshot (266)](https://github.com/user-attachments/assets/6e625bdf-9c68-4db0-9abc-d3ddc815f06f)
+
 
 
 
