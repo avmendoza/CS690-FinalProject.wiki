@@ -24,6 +24,7 @@ https://github.com/avmendoza/CS690-FinalProject/wiki/Deployment-Document
 
 ![Screenshot (260)](https://github.com/user-attachments/assets/eaa215d1-e1bb-43e8-aec3-b043e2963444)
 
+![Screenshot (267)](https://github.com/user-attachments/assets/c9ba91cc-e3e6-483d-9d8d-1b26761b1fc3)
 
 
 
