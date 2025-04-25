@@ -18,7 +18,7 @@ This document is about how to replicate the development environment for this pro
 * Go inside the project directory
 * cd ToDoProject (change directory into the solution)
 * cd ToDo (change directory into the project)
-* dotnet run
+* run the project, dotnet run
 
 ### Development
 The repository is protected so you can not directly commit to the main branch. Please follow the steps to contribute to the project:
